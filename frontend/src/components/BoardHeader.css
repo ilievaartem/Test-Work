@@ -1,0 +1,85 @@
+.board-header {
+  background: #f8f9fa;
+  padding: 20px;
+  border-bottom: 1px solid #e9ecef;
+  margin-bottom: 20px;
+}
+
+.board-header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.board-header h1 {
+  margin: 0 0 20px 0;
+  color: #333;
+  font-size: 2rem;
+}
+
+.board-actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.load-board {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.create-board {
+  display: flex;
+  align-items: center;
+}
+
+.create-form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.board-input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  min-width: 200px;
+}
+
+.board-input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.load-button,
+.create-button,
+.cancel-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.load-button,
+.create-button {
+  background: #007bff;
+  color: white;
+}
+
+.load-button:hover,
+.create-button:hover {
+  background: #0056b3;
+}
+
+.cancel-button {
+  background: #6c757d;
+  color: white;
+}
+
+.cancel-button:hover {
+  background: #545b62;
+}
